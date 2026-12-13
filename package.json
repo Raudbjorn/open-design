@@ -60,11 +60,15 @@
       "yaml": "2.9.0"
     },
     "onlyBuiltDependencies": [
+      "@ffmpeg-installer/linux-x64",
+      "@ffprobe-installer/linux-x64",
+      "@google/genai",
       "better-sqlite3",
       "core-js",
       "electron",
       "electron-winstaller",
       "esbuild",
+      "node-pty",
       "onnxruntime-node",
       "protobufjs",
       "sharp"
